@@ -24,5 +24,3 @@ TerraDG is evaluated on the four regional subsets of [GTPBD-China](https://huggi
 
 We are finalizing the codebase and documentation.
 Full source code will be open-sourced here soon.
-
-## 📖 Citation
