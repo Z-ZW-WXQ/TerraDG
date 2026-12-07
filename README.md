@@ -18,7 +18,7 @@ TerraDG is a cross-regional terraced field segmentation framework that combines 
 TerraDG is evaluated on the four regional subsets of [GTPBD-China](https://huggingface.co/datasets/wxqzzw/GTD) (Northeast, East China, Southwest, Northwest; 22,740 image–label pairs):
 
 - [GTPBD](https://huggingface.co/datasets/wxqzzw/GTD)
-- [FHAPD](https://github.com/HBGNet/HBGNet)
+
 
 ## 🚜 Code Release
 
